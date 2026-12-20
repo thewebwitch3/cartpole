@@ -443,5 +443,5 @@ Project documentation and original project materials are credited to their respe
    
 ***Made with ❤️ and a bit of 🪄.***
 <br>
-**©️ 2026 Alysha Pursley (The Web Witch). All Rights Reserved.**
+**©️ 2026 Alysha Pursley. The Web Witch. All Rights Reserved.**
 </div>
